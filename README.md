@@ -150,13 +150,13 @@ flowchart TD
 
 ---
 
-\<!-- ================= CREATIVE SIDE ================= -->
+---
 
 ## 04. Beyond Data
 
-\<table>
-\<tr>
-\<td width="50%" valign="middle">
+<table>
+<tr>
+<td width="50%" valign="middle">
 
 ### The creative side
 
@@ -164,46 +164,47 @@ Outside academics and technology, I enjoy sketching and painting.
 
 Art gives me a different way to explore ideas, experiment with details and express creativity.
 
-\</td>
-\<td width="50%" align="center" valign="middle">
+</td>
+<td width="50%" align="center" valign="middle">
 
-\<img src="[https://img.shields.io/badge/INTEREST-Sketching-718C80?style=for-the-badge](https://img.shields.io/badge/INTEREST-Sketching-718C80?style=for-the-badge)">
-\<br>\<br>
-\<img src="[https://img.shields.io/badge/INTEREST-Painting-52796F?style=for-the-badge](https://img.shields.io/badge/INTEREST-Painting-52796F?style=for-the-badge)">
-\<br>\<br>
-\<img src="[https://img.shields.io/badge/INTEREST-Art%20%26%20Design-426B68?style=for-the-badge](https://img.shields.io/badge/INTEREST-Art%20%26%20Design-426B68?style=for-the-badge)">
+<img src="https://img.shields.io/badge/SKETCHING-718C80?style=for-the-badge" />
 
-\</td>
-\</tr>
-\</table>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/PAINTING-52796F?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/CREATIVITY-426B68?style=for-the-badge" />
+
+</td>
+</tr>
+</table>
 
 ---
 
-\<!-- ================= CONTACT ================= -->
-
 ## 05. Let's Connect
 
-Interested in data, technology, statistics or creative work?
+<div align="center">
 
-Feel free to connect.
+### Have a project or an interesting idea?
 
-\<div align="center">
+I'm always happy to connect with people interested in data, technology and creativity.
 
-\<a href="[https://www.linkedin.com/in/saksham-mantinwar/](https://www.linkedin.com/in/saksham-mantinwar/)">
-\<img src="[https://img.shields.io/badge/LinkedIn-Saksham%20Mantinwar-426B68?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Saksham%20Mantinwar-426B68?style=for-the-badge\&logo=linkedin\&logoColor=white)">
-\</a>
+<br/>
 
-\<br>\<br>
+<a href="https://www.linkedin.com/in/saksham-mantinwar/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-426B68?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
-\<a href="mailto\:sakshammantinwar\@gmail.com">
-\<img src="[https://img.shields.io/badge/Email-sakshammantinwar%40gmail.com-596B68?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-sakshammantinwar%40gmail.com-596B68?style=for-the-badge\&logo=gmail\&logoColor=white)">
-\</a>
+<a href="mailto:sakshammantinwar@gmail.com">
+<img src="https://img.shields.io/badge/Email-Get%20in%20Touch-596B68?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<br>\<br>
+<br/><br/>
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=rect&color=193B35&height=65&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=193B35\&height=65\&section=footer)">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=193B35&height=65&section=footer" />
 
-\<sub>Learning continuously. Building gradually. Creating meaningfully.\</sub>
+<sub>Learning continuously. Building gradually. Creating meaningfully.</sub>
 
-\</div> \`\`\`
-
+</div>
