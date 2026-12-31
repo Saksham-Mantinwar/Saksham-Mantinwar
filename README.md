@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # Saksham Mantinwar
@@ -102,4 +101,4 @@ data, technology, statistics, and creativity.
 <sub>Learning one step at a time.</sub>
 
 </div>
-```
+
